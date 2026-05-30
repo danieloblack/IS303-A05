@@ -1,0 +1,20 @@
+CLASS: Workout
+RESPONSIBILITIES                         | COLLABORATORS
+-----------------------------------------|--------------
+Knows the exercise name                  |
+Knows the number of minutes              |
+Knows calories burned                    |
+Knows the day of the week                |
+Can check if workout is long             |
+Can display itself as a string           |
+
+
+CLASS: FitnessTracker
+RESPONSIBILITIES                         | COLLABORATORS
+-----------------------------------------|--------------
+Knows the tracker name                   |
+Tracks the workouts in the fitness log   | Workout
+Can add a workout                        | Workout
+Can calculate total calories             | Workout
+Can display the weekly summary           | Workout
+Can display the full tracker             | Workout
